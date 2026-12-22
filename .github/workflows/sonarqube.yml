@@ -101,7 +101,7 @@ jobs:
         run: bun test --coverage
 
       - name: SonarQube scan
-        uses: sonarsource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
+        uses: sonarsource/sonarqube-scan-action@df8fcbf68e4d0aa897a60b23717c13dec6bfe079 # v9.0.0
         env:
           # SONAR_HOST_URL is deliberately unset: the action targets SonarQube
           # Cloud by default and only needs the URL for self-hosted servers.
